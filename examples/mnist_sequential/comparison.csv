@@ -1,0 +1,4 @@
+run,rule,seed,dataset,architecture,n_train,examples_seen,test_accuracy,test_macro_f1,train_seconds,test_seconds,parameters,mean_post_training_drop
+mnist-backprop-sequential-s42-20261007T172205Z-bf2f7d88,backprop,42,mnist,lenet,3000,6000,0.186,0.0855878672569003,2.306579199983389,0.26663870000629686,61706,0.9075000000000001
+mnist-forward_forward-sequential-s42-20261007T172214Z-df1b04b0,forward_forward,42,mnist,lenet,3000,6000,0.1,0.01818181818181818,4.42412900000636,1.400770600012038,63206,0.125
+mnist-predictive_coding-sequential-s42-20261007T172251Z-55b27a7d,predictive_coding,42,mnist,lenet,3000,6000,0.201,0.09772067459870472,5.282833000033861,0.3000724000012269,61706,0.89875

@@ -1,0 +1,24 @@
+rule: backprop
+seed: 42
+device: cpu
+num_threads: 2
+output_dir: runs/quick
+data:
+  name: mnist
+  root: data
+  split_seed: 123
+  train_limit: 3000
+  validation_limit: 1000
+  test_limit: 2000
+model:
+  architecture: lenet
+  pooling: average
+training:
+  epochs: 3
+  batch_size: 64
+  learning_rate: 0.001
+  pc_inference_steps: 5
+  pc_inference_lr: 0.1
+representations:
+  samples_per_class: 10
+

@@ -1,0 +1,22 @@
+rule: backprop
+seed: 42
+device: cpu
+output_dir: runs/smoke
+data:
+  name: synthetic
+  synthetic_train_size: 200
+  synthetic_test_size: 100
+  train_limit: 100
+  validation_limit: 20
+  test_limit: 50
+model:
+  architecture: mlp
+  hidden_dims: [32, 16]
+training:
+  epochs: 2
+  batch_size: 20
+  pc_inference_steps: 5
+  pc_inference_lr: 0.05
+representations:
+  samples_per_class: 3
+

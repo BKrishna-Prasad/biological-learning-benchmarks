@@ -1,0 +1,22 @@
+rule: predictive_coding
+seed: 42
+device: cpu
+output_dir: runs/mnist
+data:
+  name: mnist
+  root: data
+  split_seed: 123
+model:
+  architecture: lenet
+  pooling: average
+  latent_dim: 84
+training:
+  epochs: 25
+  batch_size: 32
+  learning_rate: 0.001
+  supervised_loss: mse
+  pc_inference_steps: 20
+  pc_inference_lr: 0.1
+representations:
+  samples_per_class: 20
+

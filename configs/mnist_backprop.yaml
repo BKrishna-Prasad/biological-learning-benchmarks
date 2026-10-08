@@ -1,0 +1,20 @@
+rule: backprop
+seed: 42
+device: cpu
+output_dir: runs/mnist
+data:
+  name: mnist
+  root: data
+  split_seed: 123
+model:
+  architecture: lenet
+  pooling: average
+  latent_dim: 84
+training:
+  epochs: 25
+  batch_size: 32
+  learning_rate: 0.001
+  supervised_loss: mse
+representations:
+  samples_per_class: 20
+

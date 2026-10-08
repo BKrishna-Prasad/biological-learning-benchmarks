@@ -1,0 +1,302 @@
+[
+  {
+    "path": "examples/mnist_quick/comparison.csv",
+    "sha256": "ca99ade4a200502ffca5e66c30d7cd45bb23c94c049faf2c5d56c0691defd8bb"
+  },
+  {
+    "path": "examples/mnist_quick/comparison.json",
+    "sha256": "eab1f3a3596d12b90863503f657ece4f5cb09846e781510e0669e225483e8924"
+  },
+  {
+    "path": "examples/mnist_quick/comparison.png",
+    "sha256": "f39859c82331ac4c5a8a60cae251631907a1c9bbb46468f72e32b3520c48fcd4"
+  },
+  {
+    "path": "examples/mnist_quick/README.md",
+    "sha256": "cd83fba424e0d846de5dcd83bff110e7bb2ac948cb6f1c25f417f68db8a7d219"
+  },
+  {
+    "path": "examples/mnist_quick/runs/mnist-backprop-standard-s19-20261007T172053Z-709a0a7b/checkpoint.pt",
+    "sha256": "2f4be4e753bff4dbfa9f5995dda9ec8b33e8a87c04e00c3e83afd74541f6ec21"
+  },
+  {
+    "path": "examples/mnist_quick/runs/mnist-backprop-standard-s19-20261007T172053Z-709a0a7b/config.yaml",
+    "sha256": "1496e1e84a8365c91f6b6be2820049fa7b3d565834b10b95469606ac29d59054"
+  },
+  {
+    "path": "examples/mnist_quick/runs/mnist-backprop-standard-s19-20261007T172053Z-709a0a7b/representations.npz",
+    "sha256": "1b25db1c9a7ab5ee87b0c88edc72344554ca8c52876379b92e4f2f5ab5fe4d15"
+  },
+  {
+    "path": "examples/mnist_quick/runs/mnist-backprop-standard-s19-20261007T172053Z-709a0a7b/run.json",
+    "sha256": "bed5729b409657674d03b0da55cac1109c8c44f980678def8451a77a71e553d2"
+  },
+  {
+    "path": "examples/mnist_quick/runs/mnist-backprop-standard-s19-20261007T172053Z-709a0a7b/splits.json",
+    "sha256": "0cb34b96b315251dacda6b286fe9a375306c590d1abf224d0098d978d2843140"
+  },
+  {
+    "path": "examples/mnist_quick/runs/mnist-backprop-standard-s42-20261007T171918Z-78202203/checkpoint.pt",
+    "sha256": "fa858065e99f90f5135a32d76f839a33afefa76f2af7d9480d76ed8ed044226c"
+  },
+  {
+    "path": "examples/mnist_quick/runs/mnist-backprop-standard-s42-20261007T171918Z-78202203/config.yaml",
+    "sha256": "f0f7cb5a1f417302c2c0cab6ef3a9478d5d0303c3307ed634e933e8ebaad6061"
+  },
+  {
+    "path": "examples/mnist_quick/runs/mnist-backprop-standard-s42-20261007T171918Z-78202203/representations.npz",
+    "sha256": "522fe5414fa2a299ceb1b42b34a1c3eafd20109beded9bdebc1e7a0f977db740"
+  },
+  {
+    "path": "examples/mnist_quick/runs/mnist-backprop-standard-s42-20261007T171918Z-78202203/run.json",
+    "sha256": "9711d030e7d6eb837c5b65cf6452be03598359117d02628ee5d9be09f1d1fac1"
+  },
+  {
+    "path": "examples/mnist_quick/runs/mnist-backprop-standard-s42-20261007T171918Z-78202203/splits.json",
+    "sha256": "0cb34b96b315251dacda6b286fe9a375306c590d1abf224d0098d978d2843140"
+  },
+  {
+    "path": "examples/mnist_quick/runs/mnist-backprop-standard-s7-20261007T172048Z-cb919a28/checkpoint.pt",
+    "sha256": "588419de966e6d149922201f2109128dc23c2800fe65b4ef39844be067ed575b"
+  },
+  {
+    "path": "examples/mnist_quick/runs/mnist-backprop-standard-s7-20261007T172048Z-cb919a28/config.yaml",
+    "sha256": "be8aa6ac8e27445277cf267a87a1f5dea25d90c945e58b0edcd6ee2edce9a741"
+  },
+  {
+    "path": "examples/mnist_quick/runs/mnist-backprop-standard-s7-20261007T172048Z-cb919a28/representations.npz",
+    "sha256": "b3c362e87c7ccf610d146ab238809b43678ae2afa97f00805fc6cab2352c49b2"
+  },
+  {
+    "path": "examples/mnist_quick/runs/mnist-backprop-standard-s7-20261007T172048Z-cb919a28/run.json",
+    "sha256": "9cf8745a201c222634868c3033b3fca67d154c6c532d154c81ed86dc82a21f8f"
+  },
+  {
+    "path": "examples/mnist_quick/runs/mnist-backprop-standard-s7-20261007T172048Z-cb919a28/splits.json",
+    "sha256": "0cb34b96b315251dacda6b286fe9a375306c590d1abf224d0098d978d2843140"
+  },
+  {
+    "path": "examples/mnist_quick/runs/mnist-forward_forward-standard-s19-20261007T172116Z-2bab1310/checkpoint.pt",
+    "sha256": "e43c5d6a0fe109c0c2b2a8a294461b90cdad222389eea35470cd36266945688a"
+  },
+  {
+    "path": "examples/mnist_quick/runs/mnist-forward_forward-standard-s19-20261007T172116Z-2bab1310/config.yaml",
+    "sha256": "4769a9d913d18e8141edad66a5bba69d2a8a4efb5b422c7547f08c772019bf7c"
+  },
+  {
+    "path": "examples/mnist_quick/runs/mnist-forward_forward-standard-s19-20261007T172116Z-2bab1310/representations.npz",
+    "sha256": "5cad0ce22da0ecb95eecd159a3f70963e66500a89058a2f400bd5ad708fdff4b"
+  },
+  {
+    "path": "examples/mnist_quick/runs/mnist-forward_forward-standard-s19-20261007T172116Z-2bab1310/run.json",
+    "sha256": "82e8c70ea40f0cceed8808e1e8036b0cecff62d5f99b7d9cc99610a14c7f0c5b"
+  },
+  {
+    "path": "examples/mnist_quick/runs/mnist-forward_forward-standard-s19-20261007T172116Z-2bab1310/splits.json",
+    "sha256": "0cb34b96b315251dacda6b286fe9a375306c590d1abf224d0098d978d2843140"
+  },
+  {
+    "path": "examples/mnist_quick/runs/mnist-forward_forward-standard-s42-20261007T171924Z-96757f9f/checkpoint.pt",
+    "sha256": "ea0883da1e9a632c9074b6e4ce68f1ce23bdb9dc98be04a8159b7bca075d49d1"
+  },
+  {
+    "path": "examples/mnist_quick/runs/mnist-forward_forward-standard-s42-20261007T171924Z-96757f9f/config.yaml",
+    "sha256": "b1919e85108a18aae31c8c078c13e5d1ed66afa8aa90eceef085b71611c19165"
+  },
+  {
+    "path": "examples/mnist_quick/runs/mnist-forward_forward-standard-s42-20261007T171924Z-96757f9f/representations.npz",
+    "sha256": "09091e37b02b70ada7747ed1dd291a46c0c9537489f030a7479ba25faf25fa12"
+  },
+  {
+    "path": "examples/mnist_quick/runs/mnist-forward_forward-standard-s42-20261007T171924Z-96757f9f/run.json",
+    "sha256": "fb44a7bbd43bbdf9e7f358f1a5480404572e5d7437243d3c3ac0364370fb6f07"
+  },
+  {
+    "path": "examples/mnist_quick/runs/mnist-forward_forward-standard-s42-20261007T171924Z-96757f9f/splits.json",
+    "sha256": "0cb34b96b315251dacda6b286fe9a375306c590d1abf224d0098d978d2843140"
+  },
+  {
+    "path": "examples/mnist_quick/runs/mnist-forward_forward-standard-s7-20261007T172059Z-b5051eb4/checkpoint.pt",
+    "sha256": "e9753250289a79ad640cf689976a709a767dce8a51a284c5f3dcbc85e291fc79"
+  },
+  {
+    "path": "examples/mnist_quick/runs/mnist-forward_forward-standard-s7-20261007T172059Z-b5051eb4/config.yaml",
+    "sha256": "6a325d2fe81ec39a9b650ffb0d45f08899744eae4e5d20ebadb42aa95903b34b"
+  },
+  {
+    "path": "examples/mnist_quick/runs/mnist-forward_forward-standard-s7-20261007T172059Z-b5051eb4/representations.npz",
+    "sha256": "bb83d2ef922c751bbf37a169106eae5cd7c8c0a10c221dc0458744588f455229"
+  },
+  {
+    "path": "examples/mnist_quick/runs/mnist-forward_forward-standard-s7-20261007T172059Z-b5051eb4/run.json",
+    "sha256": "4a3f37a1d1e233e7e1a9a2293780be09658593726c070e99d4e13bb15c941343"
+  },
+  {
+    "path": "examples/mnist_quick/runs/mnist-forward_forward-standard-s7-20261007T172059Z-b5051eb4/splits.json",
+    "sha256": "0cb34b96b315251dacda6b286fe9a375306c590d1abf224d0098d978d2843140"
+  },
+  {
+    "path": "examples/mnist_quick/runs/mnist-predictive_coding-standard-s19-20261007T172147Z-28065335/checkpoint.pt",
+    "sha256": "281b0fbf0645a5c26dab0e54abbe7268ea60c661effd09bff19f0db2995240c9"
+  },
+  {
+    "path": "examples/mnist_quick/runs/mnist-predictive_coding-standard-s19-20261007T172147Z-28065335/config.yaml",
+    "sha256": "7da98d9db21ffaaf3d624aec994fcb72c194ef57068d7b60b5077b811ec28898"
+  },
+  {
+    "path": "examples/mnist_quick/runs/mnist-predictive_coding-standard-s19-20261007T172147Z-28065335/representations.npz",
+    "sha256": "ccf0130ffad703823d1b1541675fe7d86b8b4725cdb87cad40e25dad41c783f7"
+  },
+  {
+    "path": "examples/mnist_quick/runs/mnist-predictive_coding-standard-s19-20261007T172147Z-28065335/run.json",
+    "sha256": "f60aa419a6bbf034ce44f220e2220b45e4cc091ee689cb3885c9b91d6c74092c"
+  },
+  {
+    "path": "examples/mnist_quick/runs/mnist-predictive_coding-standard-s19-20261007T172147Z-28065335/splits.json",
+    "sha256": "0cb34b96b315251dacda6b286fe9a375306c590d1abf224d0098d978d2843140"
+  },
+  {
+    "path": "examples/mnist_quick/runs/mnist-predictive_coding-standard-s42-20261007T171942Z-1e032905/checkpoint.pt",
+    "sha256": "8d14e66519a8e2243fa50b3c46bb94ff73d1dd25eae6338efc138d3780ca0c70"
+  },
+  {
+    "path": "examples/mnist_quick/runs/mnist-predictive_coding-standard-s42-20261007T171942Z-1e032905/config.yaml",
+    "sha256": "6689f3c8eab7c61433e1ad707a0a161755cd99aa9fd7daba7486434377e77361"
+  },
+  {
+    "path": "examples/mnist_quick/runs/mnist-predictive_coding-standard-s42-20261007T171942Z-1e032905/representations.npz",
+    "sha256": "970c78eeedb540e82137ae15a7d8337b50c1f218149e010e5453c5f355947e6f"
+  },
+  {
+    "path": "examples/mnist_quick/runs/mnist-predictive_coding-standard-s42-20261007T171942Z-1e032905/run.json",
+    "sha256": "56a119b258975d4dc74c505b6de5c50b054cbadfe6f0553d3db5e3d35738d57c"
+  },
+  {
+    "path": "examples/mnist_quick/runs/mnist-predictive_coding-standard-s42-20261007T171942Z-1e032905/splits.json",
+    "sha256": "0cb34b96b315251dacda6b286fe9a375306c590d1abf224d0098d978d2843140"
+  },
+  {
+    "path": "examples/mnist_quick/runs/mnist-predictive_coding-standard-s7-20261007T172135Z-7ec49342/checkpoint.pt",
+    "sha256": "169d3df0c67e49384bc84d93ca8ccbda08c93413fc9cfbef618158a602fbe11b"
+  },
+  {
+    "path": "examples/mnist_quick/runs/mnist-predictive_coding-standard-s7-20261007T172135Z-7ec49342/config.yaml",
+    "sha256": "6d878cbfb84b9b2f08a06ac60831291603846364dc46a14fbbf98f2342f114ba"
+  },
+  {
+    "path": "examples/mnist_quick/runs/mnist-predictive_coding-standard-s7-20261007T172135Z-7ec49342/representations.npz",
+    "sha256": "b6b528aa288d760d4758cacc5d4c7b5eed2c93fc3bd9b23c42f62bbd80172a07"
+  },
+  {
+    "path": "examples/mnist_quick/runs/mnist-predictive_coding-standard-s7-20261007T172135Z-7ec49342/run.json",
+    "sha256": "e9d0ab4699f4a29d6b51612623cec40e72bf6225d33c8c3e4c204ba897881b5e"
+  },
+  {
+    "path": "examples/mnist_quick/runs/mnist-predictive_coding-standard-s7-20261007T172135Z-7ec49342/splits.json",
+    "sha256": "0cb34b96b315251dacda6b286fe9a375306c590d1abf224d0098d978d2843140"
+  },
+  {
+    "path": "examples/mnist_representations/analysis.npz",
+    "sha256": "c0d3c77cd28d28cf120976857d26cebb3bdd512284c8ce1ad3cba77324030a82"
+  },
+  {
+    "path": "examples/mnist_representations/geometry_path.json",
+    "sha256": "8967470eb77db1e7bbc430190541e7886e7ff355d6b30858409ba27d3b3b9c94"
+  },
+  {
+    "path": "examples/mnist_representations/geometry_path.png",
+    "sha256": "82d5dc5920845293b43e65fde681b644556c71cadaf63521bc9e3e55ce8997dc"
+  },
+  {
+    "path": "examples/mnist_representations/representations.json",
+    "sha256": "2e4cd6784ecbac7ab745ca4f68a5a46b95bae9a7a1541fc8375e311c2e9fad1f"
+  },
+  {
+    "path": "examples/mnist_representations/representations.png",
+    "sha256": "76298cc1da28e89146b295f0f01e4122e90423bbf45362c7c7f6217d3f1b972a"
+  },
+  {
+    "path": "examples/mnist_sequential/comparison.csv",
+    "sha256": "c2b3f9aa65445ba9275dc3d8ec56eab39526367a0c4048a05f27c742482a630e"
+  },
+  {
+    "path": "examples/mnist_sequential/comparison.json",
+    "sha256": "c0a279a0df8932d83839c63a33432a908a317f01199ed14f318815c3b5e8bf49"
+  },
+  {
+    "path": "examples/mnist_sequential/comparison.png",
+    "sha256": "35f98336b6b0dd3ef3a8986a9304f318b551dfae96775ce37d3fc7b3670e086e"
+  },
+  {
+    "path": "examples/mnist_sequential/README.md",
+    "sha256": "b6e317aec5597d51c6168b2c55d388ad0c36204c857b6b5c4d726178ad88fcad"
+  },
+  {
+    "path": "examples/mnist_sequential/runs/mnist-backprop-sequential-s42-20261007T172205Z-bf2f7d88/checkpoint.pt",
+    "sha256": "81eaa7bd87fdbcdfaa3ad9649e52d59595b99641aca5172769044f41383792a7"
+  },
+  {
+    "path": "examples/mnist_sequential/runs/mnist-backprop-sequential-s42-20261007T172205Z-bf2f7d88/config.yaml",
+    "sha256": "d9c2d86913c48109c31bae6e124652dc5729fc4a64f3872cea7980f0620413ab"
+  },
+  {
+    "path": "examples/mnist_sequential/runs/mnist-backprop-sequential-s42-20261007T172205Z-bf2f7d88/representations.npz",
+    "sha256": "f7f4c599fbdee0a66c475d14d8d43aa4d4e1a9e413e02028ef6fe0ac74391a5b"
+  },
+  {
+    "path": "examples/mnist_sequential/runs/mnist-backprop-sequential-s42-20261007T172205Z-bf2f7d88/run.json",
+    "sha256": "9d36452c9f4f506330f1f21db915f4acad5059b1c9b87c277d45058f59acbfbc"
+  },
+  {
+    "path": "examples/mnist_sequential/runs/mnist-backprop-sequential-s42-20261007T172205Z-bf2f7d88/splits.json",
+    "sha256": "d27b82be8e2e1da1ee19e4d60e8c4c30f362792f166e4bf27c9275495c292eb6"
+  },
+  {
+    "path": "examples/mnist_sequential/runs/mnist-forward_forward-sequential-s42-20261007T172214Z-df1b04b0/checkpoint.pt",
+    "sha256": "fce2ba3e66aacbc20e4ea0527eb3f9df427d3985f0a0d7abdbe70bfa86f99d87"
+  },
+  {
+    "path": "examples/mnist_sequential/runs/mnist-forward_forward-sequential-s42-20261007T172214Z-df1b04b0/config.yaml",
+    "sha256": "ea0be6399d2bfa5e77d2ff8cbd2709e2244b3bef024debd10a1acf3ff2cdda59"
+  },
+  {
+    "path": "examples/mnist_sequential/runs/mnist-forward_forward-sequential-s42-20261007T172214Z-df1b04b0/representations.npz",
+    "sha256": "67a6f0301b29ffa0ebcd9e67234a6892bfe0d5538812691723ee21f7170c4540"
+  },
+  {
+    "path": "examples/mnist_sequential/runs/mnist-forward_forward-sequential-s42-20261007T172214Z-df1b04b0/run.json",
+    "sha256": "8ed632a2e0a164fae8fb256889102df9fc651e6f24d59d53faf060f3a14222e1"
+  },
+  {
+    "path": "examples/mnist_sequential/runs/mnist-forward_forward-sequential-s42-20261007T172214Z-df1b04b0/splits.json",
+    "sha256": "d27b82be8e2e1da1ee19e4d60e8c4c30f362792f166e4bf27c9275495c292eb6"
+  },
+  {
+    "path": "examples/mnist_sequential/runs/mnist-predictive_coding-sequential-s42-20261007T172251Z-55b27a7d/checkpoint.pt",
+    "sha256": "2b46029202b579a09396a99e2a5c34088995e6579c9ed2397389e5c5f7590182"
+  },
+  {
+    "path": "examples/mnist_sequential/runs/mnist-predictive_coding-sequential-s42-20261007T172251Z-55b27a7d/config.yaml",
+    "sha256": "03c22284d89e48a5d643798fc2b4b79e64d2ab6fa5901574a8faf2fa4bc6148e"
+  },
+  {
+    "path": "examples/mnist_sequential/runs/mnist-predictive_coding-sequential-s42-20261007T172251Z-55b27a7d/representations.npz",
+    "sha256": "61842e06956fa20c4f97fbcd0fa88dd16387bcec4a83e81f6a6bf972022e6b9b"
+  },
+  {
+    "path": "examples/mnist_sequential/runs/mnist-predictive_coding-sequential-s42-20261007T172251Z-55b27a7d/run.json",
+    "sha256": "fd498182b51fbff57151cecb98a5c9cad89d2347bfff2f9094a53175818e7177"
+  },
+  {
+    "path": "examples/mnist_sequential/runs/mnist-predictive_coding-sequential-s42-20261007T172251Z-55b27a7d/splits.json",
+    "sha256": "d27b82be8e2e1da1ee19e4d60e8c4c30f362792f166e4bf27c9275495c292eb6"
+  },
+  {
+    "path": "examples/mnist_sequential/sequential.png",
+    "sha256": "4ce4a55734fb77a2242a0ea4d65c393b2e7df40373c24b0f46b63b283714ab28"
+  },
+  {
+    "path": "examples/README.md",
+    "sha256": "c61ca60ff2fa78b17add349dac549b8ccbcc5bfe88ff71b6154edb2fefa92629"
+  }
+]

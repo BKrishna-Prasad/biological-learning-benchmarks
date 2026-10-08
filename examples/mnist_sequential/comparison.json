@@ -1,0 +1,78 @@
+{
+  "runs": [
+    {
+      "run": "mnist-backprop-sequential-s42-20261007T172205Z-bf2f7d88",
+      "rule": "backprop",
+      "seed": 42,
+      "dataset": "mnist",
+      "architecture": "lenet",
+      "n_train": 3000,
+      "examples_seen": 6000,
+      "test_accuracy": 0.186,
+      "test_macro_f1": 0.0855878672569003,
+      "train_seconds": 2.306579199983389,
+      "test_seconds": 0.26663870000629686,
+      "parameters": 61706,
+      "mean_post_training_drop": 0.9075000000000001
+    },
+    {
+      "run": "mnist-forward_forward-sequential-s42-20261007T172214Z-df1b04b0",
+      "rule": "forward_forward",
+      "seed": 42,
+      "dataset": "mnist",
+      "architecture": "lenet",
+      "n_train": 3000,
+      "examples_seen": 6000,
+      "test_accuracy": 0.1,
+      "test_macro_f1": 0.01818181818181818,
+      "train_seconds": 4.42412900000636,
+      "test_seconds": 1.400770600012038,
+      "parameters": 63206,
+      "mean_post_training_drop": 0.125
+    },
+    {
+      "run": "mnist-predictive_coding-sequential-s42-20261007T172251Z-55b27a7d",
+      "rule": "predictive_coding",
+      "seed": 42,
+      "dataset": "mnist",
+      "architecture": "lenet",
+      "n_train": 3000,
+      "examples_seen": 6000,
+      "test_accuracy": 0.201,
+      "test_macro_f1": 0.09772067459870472,
+      "train_seconds": 5.282833000033861,
+      "test_seconds": 0.3000724000012269,
+      "parameters": 61706,
+      "mean_post_training_drop": 0.89875
+    }
+  ],
+  "aggregate": [
+    {
+      "rule": "backprop",
+      "n_train": 3000,
+      "n_seeds": 1,
+      "accuracy_mean": 0.186,
+      "accuracy_std": null,
+      "training_seconds_mean": 2.306579199983389
+    },
+    {
+      "rule": "forward_forward",
+      "n_train": 3000,
+      "n_seeds": 1,
+      "accuracy_mean": 0.1,
+      "accuracy_std": null,
+      "training_seconds_mean": 4.42412900000636
+    },
+    {
+      "rule": "predictive_coding",
+      "n_train": 3000,
+      "n_seeds": 1,
+      "accuracy_mean": 0.201,
+      "accuracy_std": null,
+      "training_seconds_mean": 5.282833000033861
+    }
+  ],
+  "accuracy_unit": "fraction",
+  "timing": "same recorded environment; training excludes evaluation",
+  "interpretation": "Small budgets and single seeds do not support broad algorithm rankings."
+}

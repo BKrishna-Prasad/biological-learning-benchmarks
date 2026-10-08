@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "biological-learning-benchmarks"
+version = "0.1.0"
+description = "A small benchmark for backpropagation, Forward-Forward, and predictive coding."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "torch>=2.7,<3", "torchvision>=0.22,<1", "numpy>=1.26,<3",
+  "PyYAML>=6,<7", "matplotlib>=3.8,<4", "scikit-learn>=1.4,<2",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<9", "ruff>=0.11,<1", "build>=1,<2"]
+umap = ["umap-learn>=0.5.7,<0.6"]
+notebooks = ["jupyterlab>=4,<5"]
+
+[project.scripts]
+biolearn-run = "biolearn.run:main"
+biolearn-compare = "biolearn.compare:main"
+biolearn-representations = "biolearn.representations:main"
+biolearn-sweep = "biolearn.sweep:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]

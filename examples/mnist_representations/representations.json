@@ -1,0 +1,48 @@
+{
+  "embedding": "pca",
+  "rdm_method": "correlation",
+  "layer": "hidden",
+  "runs": [
+    {
+      "run": "mnist-backprop-standard-s42-20261007T171918Z-78202203",
+      "layer": "hidden",
+      "undefined_rdm_pairs": 0,
+      "conditioning": "image_only"
+    },
+    {
+      "run": "mnist-forward_forward-standard-s42-20261007T171924Z-96757f9f",
+      "layer": "hidden",
+      "undefined_rdm_pairs": 0,
+      "conditioning": "neutral"
+    },
+    {
+      "run": "mnist-predictive_coding-standard-s42-20261007T171942Z-1e032905",
+      "layer": "hidden",
+      "undefined_rdm_pairs": 0,
+      "conditioning": "image_only"
+    }
+  ],
+  "labels": [
+    "backprop / seed 42",
+    "forward_forward / seed 42",
+    "predictive_coding / seed 42"
+  ],
+  "rdm_pearson_similarity": [
+    [
+      0.9999999999999998,
+      0.4163916612368442,
+      0.9229597967121462
+    ],
+    [
+      0.4163916612368442,
+      0.9999999999999999,
+      0.42504432850586266
+    ],
+    [
+      0.9229597967121462,
+      0.4250443285058626,
+      1.0
+    ]
+  ],
+  "interpretation": "Descriptive geometry; embeddings do not establish disentanglement."
+}
